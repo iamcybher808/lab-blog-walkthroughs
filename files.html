@@ -1,1 +1,71 @@
-test
+---
+
+Microsoft Business Email Compromise (BEC) 
+We will review a real-world scenario from Blue Cape Security. In this investigation, we will identify how an attacker sends a phishing email to an organization to gain unauthorized access, potentially leading to a BEC incident. 
+Microsoft Business Email Compromise (BEC) attack.In our investigation, we are going to dive into Unified Audit Logs (UAL) to investigate the impact of a phishing email from an attacker. 
+Defintion
+What are Unified Audit Logs (UAL)? UAL are comprehensive logs that show the activity of user email associated with Microsoft 365. Its features include the use of various Microsoft services such as Exchange (Mail), SharePoint, and Teams. It also contains Entra ID logs related to credential usage, including successful and failed login attempts. 
+What to Consider 
+Population time of logs - it takes time for the system to generate them right away. In cases where logs associated with Exchange and SharePoint can take up to 60 minutes. The log latency for Entra ID can take up to 24 hours.
+As a Threat Hunter or Incident Response that, you have to be patient for logs to generate to review them when it's appropriate. In cases, as a Threat Hunter, this will be good because you are proactive and may see this type of activity before an alert is triggered. Incident Response and even SOC analysts are reactive towards investigating and triaging alerts. 
+The time period for log retention: you must consider how long you have access to the logs. The more extended logs we have, can be beneficial to understand what is available and how long we will have access to it. Oftentimes, as an investigator, you are under high pressure and have to think quickly during an incident. The clock is ticking, and your nerves are all over the place. You have to think strategically.
+E3/Business Premium: logs are retained for 180 days.
+E5 logs are retained for 1 year.
+Microsoft Sentinel Data Lake or supplemental licensing, UAL data can be retained up to 10 years.
+
+Audit log activities
+Discover how to monitor and investigate activities in Microsoft 365 with the unified audit log. Search for specific…learn.microsoft.com
+Goal 
+Extract the Microsoft 365 UAL from a live M365 environment for offline analysis. 
+Azure Active Directory is also known as Entra ID.
+All of this information helps identify which service generated the event.
+
+If we are able to identify attributions, then we can identify commonalities in user behaviors. In user behavior, we can relate the email address to the user to the origins of the account then we can understand what type of behaviors are designated in the environment. Consider the following: user access, login or logoff times, and daily tasks. We have to consider both normal and abnormal patterns to spot legitimate and malicious activity. In this case, the activity here in the UAL records activity is not normal.
+Records of user: jsmith@4fkx4f.onmicrosoft.com with Microsoft exchange, this depicts the Microsoft's 365 email platform in Timeline Explorer.Most attackers that are able to gain access to a user's mailbox wants to understand the user's accessibility to data. Attackers will monitor their mailbox and patiently wait to see if they can find anything worth storing for when they begin their processing of data exfiltration. 
+In reference, it's almost like when a cheetah in the wild waits on its prey to become vulnerable, and then its strikes. They wait till when its the right moment. The attacker does the same thing, they don't want just a portion of data they want to the whole meal (in this reference its data), and whatever is appeasing or appetizing to fulfill their action on objectives.
+Phishing (BOLO).The IP address from the different entries shows that one contains an actual IP address and the other does not. There is no user agent present.
+There are cases sometimes this can be normal but it would be helpful to:
+Mobile Access: Authenticate to Microsoft 365 email from home using a personal mobile device.
+Remote Access: Access Microsoft 365 email from a public café while connected through a 5G cellular network.
+Corporate Access: Return home and access Outlook from a managed corporate laptop.
+
+It's important to do a check to see is legitimate and what is not. The results from running these steps may result in different IP addresses and user agents.
+Operation: MailItemsAccessed by user: jsmith@4fkx4f.onmicrosoft.com.User Agent contains no strings. We want to dig through and filter out the user id, we are questionable about what account by identifying the email forwarding activity. Is there anyway this account has set up new operations like a new inbox rule, setting an inbox rule or removing an inbox rule. 
+Let's dive in a bit, we are going to filter out for new-inboxrule. The action to set a new-inboxrule allows you to create rules for the mailbox. 
+Overview of the inboxrule for user: jsmith@4fkx4f.onmicrosoft.com.Narrowing filter option: new-inboxrule.There are five entries total, while looking through each there was something that stood out the most in the last time entry where there a forward attachment and suspicious email address.
+Name: "ForwardAsAttachmentTo"
+Value: "abadguy@protonmail.com"
+Name and Value fields that are associated with the attacker. We have to quickly react, if we have reviewed all the logs here then we have to make a determination. Is this activity a potential BEC incident or not? With all of the leading factors that we have documented, yes, this is a BEC incident. We have to take the proper steps to move quickly and take action. The source IP in question and we have to action to investigate its origin.
+Reflection
+Based on my previous experience from what I have seen inside of email environments. There are cases where organizations will allow their employees to forward email to themselves for work purposes. I can see this as being a good and bad thing. The good part is that you can have access to your work material if you need to read something that does not contain sensitive information. If it does contain sensitive information then you should consider not sending to your personal email in spite if your personal email is ever compromised.
+For best security practices, we want to do our due diligence and follow suit to creating a structured email environment and know what is acceptable. There are some organizations that choose to block or restrict forwarding to external email addresses to reduce the chance of any type of attacks like Adversary in The Middle (AiTM) or the possibility of a compromised account.
+The user account: jsmith@4fkx4f.onmicrosoft.com. The IP address is associated with the region of Hong Kong. Is there a chance the user traveled to this region and logged in? Possibly but the changes are very slim. We can consider if our company has an acceptable use policy and we can identify what regions around the world, employees cant work or see check in with the user to validate their work schedule if they were working in Hong Kong. We can assume based on the Exchange events, Entra ID logon events, and Open-Source Intelligence (OSINT) geolocation data that the user, John Smith, was compromised. We have identified the suspicious IP address: 193.176.211[.]183, we will narrow down and find any other correlating authentication events.
+Identifying the IP address range associated with the suspicious activity.OSINT search on AbuseIPDB.
+https://www.abuseipdb.com/check/193.176.211.183
+OSINT search on Geolocation.Geolocate the Location of an IP Address | Geolocation
+Free service to geolocate a visitor\'s IP location, such as country, city, latitude, longitude, ZIP code, time zone…www.geolocation.com
+As a BEC incident, it's important to take the next steps to remove the attacker's access to John Smith's account and prevent any further malicious activity. We would want to invalidate any active access tokens in Microsoft Entra ID.
+Next steps:
+Revoke the sessions - the user's access has to be re-authenticated by:
+
+Username.
+Password.
+Multi-factor authentication (MFA), only useful if turned-on.
+
+2. Reset the user's password to prevent the attacker to have access to the account.
+Incident Response Lifecycle:
+We have went through the steps for containment, eradication, and recovery actions for the compromised account.
+Incident Response Lifecycle. Recap Summary:
+In this real-world scenario, we were able to walk through identifying searching and investigating UAL in hope to identify a compromised incident. Identifying logs in the cloud is another unique speciality. Its important to know how to extract logs because depending if you are looking through multiple customer environments. You will need a strategy to view the events so it's manageable to read and review.
+During my career as a Threat Hunter, I would review log sources that were well over 500,000+ events. At times, it was very overwhelming to investigate through the data. You would feel like you had to look over everything and realistically, this was not tangible in a short time. When you are able to filter and search for the correct information it makes it makes it tangible to take the data and extract it to a dashboard or csv file. 
+There are some case nuisances when looking at the logs, sometimes they are delayed or incomplete so you have to fill in the gaps to figure out what is happening. This is where I tend to use OSINT or internal systems to look through platforms to identify patterns. 
+Threat hunting comes with a lot of uncertainty so it's not always spot on so you have to rely on your senses and knowledge to tell you when you need to take security actions. Logs are not instilled just for regulation and compliance. Logs are an investigator's goldmine to find artifacts that will help them to solve an investigation or incident.
+
+---
+
+🌐 Connect With Me
+Stay connected and explore my work across socials on:
+🔗 LinkedIn:
+Connect with me on LinkedIn → https://www.linkedin.com/in/cwrigh
+💻 GitHub:
+Explore my projects on GitHub → https://github.com/iamcybher808
