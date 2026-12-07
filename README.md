@@ -11,4 +11,4 @@ This section includes labs and blog walkthroughs of projects done for career gro
 # Blog 
 | Topic | Overview |
 |---|---|
-| [Compromising the Developer Workflow: Malicious Claude Code Extensions](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/e72195b4e1ffca64aa759e8ff73212752e8a1349c7d0168028955391f943e7e6/Malicious%20Claude%20Code%20Extension.pdf)| The document examines a supply chain attack involving malicious Claude Code extensions on the Cursor platform that exposed thousands of developers to malware designed to establish persistent SSH backdoors and exfiltrate host data. |
+| [Compromising the Developer Workflow: Malicious Claude Code Extensions](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/5956cf2496c7393dd379843cd3bc798b85a9bdc810975b1e992de520724434b3/supply-chain-attack_claudecodeextension.md)| The document examines a supply chain attack involving malicious Claude Code extensions on the Cursor platform that exposed thousands of developers to malware designed to establish persistent SSH backdoors and exfiltrate host data. |
