@@ -3,7 +3,7 @@ This section includes labs and blog walkthroughs of projects done for career gro
 
 | Topic | Description | Why is this important? |
 |---|---|---|
-| Blue Cape Security [Microsoft 365 Business Email Compromise (BEC) Investigation]()| Identified how an attacker sends a phishing email to an organization to gain unauthorized access. | Understand how emails can lead to a BEC incident that compromises a network environment. |
+| [Blue Cape Security - Microsoft 365 Business Email Compromise (BEC) Investigation](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/e9552ba9fbc427233c3a1f5a6d8b6537bef09641b4ca6bab1808f39a3de6178b/BEC-Microsoft365UAL.md)| Identified how an attacker sends a phishing email to an organization to gain unauthorized access. | Understand how emails can lead to a BEC incident that compromises a network environment. |
 
 
 
