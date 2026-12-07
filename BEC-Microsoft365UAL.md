@@ -135,6 +135,6 @@ Investigating cloud-based Business Email Compromise requires combining audit log
 * **Remediation** requires revoking active Entra ID user sessions, resetting passwords, purging malicious rules, and enforcing external email forwarding restrictions.
 
 ### Resources
-[Microsoft Audit Logs](https://learn.microsoft.com/en-us/purview/audit-log-activities?source=post_page-----6e5c2d979cf6)
-[Presentation PowerPoint M365 BEC]
+1. [Microsoft Audit Logs](https://learn.microsoft.com/en-us/purview/audit-log-activities?source=post_page-----6e5c2d979cf6)
+2. [Presentation PowerPoint M365 BEC](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/1c51a2d7c86b925921f42416fe5bc50896e3fe001762369d2750e909aa1ce1a8/M365BEC-BCWT.pdf)
 
