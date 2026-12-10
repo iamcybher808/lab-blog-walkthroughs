@@ -1,5 +1,5 @@
 ## Introduction
-<img width="900" height="520" alt="image" src="https://github.com/user-attachments/assets/715a6749-8572-461c-b141-26b5f2179267" />
+<p align="center"> <img width="900" height="520" alt="image" src="https://github.com/user-attachments/assets/715a6749-8572-461c-b141-26b5f2179267" />
 
 Imagine an invisible intruder silently reading every sensitive financial email in your organization, patiently lurking like a wild predator waiting for the perfect moment to execute a high-dollar wire fraud—all without raising a single standard antivirus alert.
 
