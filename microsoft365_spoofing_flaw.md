@@ -37,6 +37,8 @@ The Microsoft on-premises inbound connector (-ConnectorType OnPremises) is for h
 Mitigation:
 Microsoft has implemented a containment rule worldwide in Microsoft Defender for Office 365 that causes emails that appear to be spoofed to fail authentication checks. 
 
+Although the timeline shows this to be dated back to 2024. Currently, we are seeing reoccurring attacks that attackers are leveraging for their objectives. Its important for teams to understand their environment even if you do set up your environment correctly. Sometimes, there are loop holes that attackers can bypass. 
+
 Resources:
 - [Configure mail flow using connectors in Exchange Online](https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/use-connectors-to-configure-mail-flow/use-connectors-to-configure-mail-flow)
 - [Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html?m=1)
