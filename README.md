@@ -9,7 +9,7 @@ This section includes labs and blog walkthroughs of projects done for career gro
 
 
 # Blog 
-| Topic | Overview |
-|---|---|
-| [Compromising the Developer Workflow: Malicious Claude Code Extensions](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/5956cf2496c7393dd379843cd3bc798b85a9bdc810975b1e992de520724434b3/supply-chain-attack_claudecodeextension.md)| The document examines a supply chain attack involving malicious Claude Code extensions on the Cursor platform that exposed thousands of developers to malware designed to establish persistent SSH backdoors and exfiltrate host data. |
-| [Trusted but Deceived: Investigating the Microsoft 365 Spoofing Flaw](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/11b50be379d4a4a155bb6778872e9d8976a16fdc1cbdbe53ca5b0e5eaf6a1cf7/microsoft365_spoofing_flaw.md)| Document the investigation of a spoofing flaw in Microsoft 365, detailing the attacker's workflow, email spoofing campaigns, and mitigation strategies. |
+| Concept | Topic | Overview |
+|---|---|---|
+| Supply Chain | [Compromising the Developer Workflow: Malicious Claude Code Extensions](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/5956cf2496c7393dd379843cd3bc798b85a9bdc810975b1e992de520724434b3/supply-chain-attack_claudecodeextension.md) | The document examines a supply chain attack involving malicious Claude Code extensions on the Cursor platform that exposed thousands of developers to malware designed to establish persistent SSH backdoors and exfiltrate host data. 
+| Email Security | [Trusted but Deceived: Investigating the Microsoft 365 Spoofing Flaw](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/11b50be379d4a4a155bb6778872e9d8976a16fdc1cbdbe53ca5b0e5eaf6a1cf7/microsoft365_spoofing_flaw.md) | Document the investigation of a spoofing flaw in Microsoft 365, detailing the attacker's workflow, email spoofing campaigns, and mitigation strategies. |
