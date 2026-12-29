@@ -163,7 +163,7 @@ As organizations increasingly adopt AI-driven workflows and automated communicat
 - [Omid Mirzaei Too salty to handle: Exposing cases of CSS abuse for hidden …](https://blog.talosintelligence.com/too-salty-to-handle-exposing-cases-of-css-abuse-for-hidden-text-salting/)
 
 ## [Comic Skit Visual](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/main/How_Redirected_Re-Sent_Emails_Fool_Work_Environments.pdf)
-### Description visual of how re-sent emails are configured by employees where attackers can leverage. 
+### Description visual of how re-sent emails are configured by employees where attackers can leverage to send phishing lures. 
 <img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/4545febb-cfb2-4e3a-ba24-9a946b4839fe" />
 <img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/eb8b31ee-f0fd-425e-b8d0-f28b3bf422a5" />
 <img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/a74fd6c5-5ee2-4979-97ba-b12e54e782e5" />
