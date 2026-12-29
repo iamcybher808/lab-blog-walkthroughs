@@ -162,7 +162,7 @@ As organizations increasingly adopt AI-driven workflows and automated communicat
 - [Roni Yehanov The Risk of Consumer-to-Corporate Re-Sent Emails](https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/?utm_campaign=u42+research_resent-phishing&utm_source=twitter&utm_medium=social&utm_content=1796398094)
 - [Omid Mirzaei Too salty to handle: Exposing cases of CSS abuse for hidden …](https://blog.talosintelligence.com/too-salty-to-handle-exposing-cases-of-css-abuse-for-hidden-text-salting/)
 
-## [Comic Skit Visual](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/main/How_Redirected_Re-Sent_Emails_Fool_Work_Environments.pdf)
+# [Comic Skit Visual](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/main/How_Redirected_Re-Sent_Emails_Fool_Work_Environments.pdf)
 ### Description visual of how re-sent emails are configured by employees where attackers can leverage to send phishing lures. 
 <img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/4545febb-cfb2-4e3a-ba24-9a946b4839fe" />
 <img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/eb8b31ee-f0fd-425e-b8d0-f28b3bf422a5" />
