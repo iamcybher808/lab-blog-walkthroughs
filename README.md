@@ -8,7 +8,7 @@ This section includes labs and blog walkthroughs of projects done for career gro
 | [SC-300 - IAM Security Labs](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/834949eb39314c775410980db44cfefdbb8079925da22913a7fb8a1532247f5e/IAM-Security-Labs.md)| Designed for structured learning, the plan begins with an environment setup and leads sequentially through guided labs to ensure full hands-on coverage for security. | Understand about configurations and maintaining accounts in Azure. Attackers can utilize accounts to gain access to the network via identity accounts or misconfigurations. |
 
 
-# Blog 
+# Blogs
 | Concept | Topic | Description |
 |---|---|---|
 | Supply Chain | [Compromising the Developer Workflow: Malicious Claude Code Extensions](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/5956cf2496c7393dd379843cd3bc798b85a9bdc810975b1e992de520724434b3/supply-chain-attack_claudecodeextension.md) | The document examines a supply chain attack involving malicious Claude Code extensions on the Cursor platform that exposed thousands of developers to malware designed to establish persistent SSH backdoors and exfiltrate host data. 
