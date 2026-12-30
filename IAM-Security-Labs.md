@@ -1,7 +1,7 @@
 # IAM Security Labs 
 
 Description: 
-This intensive study bootcamp covers the **four major domains of the Microsoft SC-300 study guide**. Designed for structured learning, the plan begins with an environment setup on Day 0 and leads sequentially through 13 guided labs to ensure full hands-on coverage of key exam skills.
+This intensive walkrthough covers the **four major domains of the Microsoft SC-300 study guide**. Designed for structured learning, the plan begins with an environment setup and leads sequentially through guided labs to ensure full hands-on coverage for security.
 
 ### **Curriculum &amp; Skill Domains**
 
