@@ -5,7 +5,7 @@ This section includes labs and blog walkthroughs of projects done for career gro
 |---|---|---|
 | [Blue Cape Security - Microsoft 365 Business Email Compromise (BEC) Investigation](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/e9552ba9fbc427233c3a1f5a6d8b6537bef09641b4ca6bab1808f39a3de6178b/BEC-Microsoft365UAL.md)| Identified how an attacker sends a phishing email to an organization to gain unauthorized access. | Understand how emails can lead to a BEC incident that compromises a network environment. |
 | [Azure Threat Hunting](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/834949eb39314c775410980db44cfefdbb8079925da22913a7fb8a1532247f5e/azure-threat-hunting-cwlab.md)| Coming Soon | Coming Soon |
-| [SC-300 - IAM Security Labs](https://github.com/iamcybher808/labazure-entra-identity-security/blob/7013ddf0639b6df0098e810d19c1ebc68812b97d/README.md)| Designed for structured learning, the plan begins with an environment setup and leads sequentially through guided labs to ensure full hands-on coverage for security. | Understand about configurations and maintaining accounts in Azure. Attackers can utilize accounts to gain access to the network via identity accounts or misconfigurations. |
+| [SC-300 - IAM Security Labs](https://github.com/iamcybher808/labazure-entra-identity-security.git)| Designed for structured learning, the plan begins with an environment setup and leads sequentially through guided labs to ensure full hands-on coverage for security. | Understand about configurations and maintaining accounts in Azure. Attackers can utilize accounts to gain access to the network via identity accounts or misconfigurations. |
 
 
 # Blogs
